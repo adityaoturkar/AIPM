@@ -10,6 +10,7 @@ Deep-dive analyses of products using the [AIPM Product Framework](../README.md#t
 | [Turo](turo-teardown.md) | Marketplace / Mobility | Two-sided marketplace trust, host/guest dynamics, competitive positioning | ~10 min |
 | [Robinhood](robinhood-teardown.md) | Fintech / AI Banking | AI-powered financial OS thesis, trust dynamics post-2021, Gold subscription LTV | ~11 min |
 | [Walmart.com](walmart-teardown.md) | Retail / Omnichannel Marketplace | Store-as-fulfillment moat, 1P/3P trust gap, retail media monetization | ~10 min |
+| [OpenAI](openai-teardown.md) | AI Platform / Hardware | Four-business revenue mix, compute partnerships, speculative hardware roadmap (donut speaker, manufacturing, GTM) | ~14 min |
 
 ## How to Read a Teardown
 
@@ -209,4 +210,4 @@ Product teardowns serve three purposes in your PM portfolio:
 
 ---
 
-**Last updated:** 2026-07-13
+**Last updated:** 2026-12-09
